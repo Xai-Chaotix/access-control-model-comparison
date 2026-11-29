@@ -1,2 +1,2 @@
 # access-control-model-comparison
-ython-based comparison of DAC, RBAC, and ABAC for enterprise IAM, including baseline authorization tests and lifecycle-change experiments.
+Python-based comparison of DAC, RBAC, and ABAC for enterprise IAM, including baseline authorization tests and lifecycle-change experiments.
